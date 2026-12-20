@@ -121,4 +121,4 @@ This project demonstrates practical skills in cloud data storage, SQL-based data
 
 ## Author
 
-B.E. Computer Science Student | Aspiring Data Analyst
+B.E. Computer Science Student | Aspiring cloud engineer
